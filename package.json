@@ -1,0 +1,1 @@
+{"description":"VLESS over WebSocket on Vercel Functions, written from scratch with zero dependencies","engines":{"node":">=18"},"name":"vercel-vless","private":true,"type":"module","version":"1.0.0"}

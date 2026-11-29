@@ -1,0 +1,1 @@
+{"functions":{"api/vless.js":{"maxDuration":300}},"rewrites":[{"destination":"/api/vless","source":"/"}]}
